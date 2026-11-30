@@ -5,3 +5,6 @@
 # https://translate.discourse.org/
 
 sv:
+  site_settings:
+    tag_by_group_enabled: "Aktivera automatisk taggning av ämnen utifrån användarnas grupptillhörighet."
+    tag_by_group_tags_for_groups: "Listan ska innehålla par av gruppnamn och motsvarande taggar, till exempel 'customers, high-priority'. För att begränsa taggarnas synlighet till personalen lägger du till dem i en tagg-grupp som bara personalen kan se."
